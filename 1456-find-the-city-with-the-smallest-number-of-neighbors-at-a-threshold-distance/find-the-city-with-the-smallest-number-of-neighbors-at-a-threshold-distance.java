@@ -19,12 +19,12 @@ class Solution {
         {
             for(int i=0;i<n;i++)
             {
-                if(dist[i][k]>distanceThreshold)  continue;
+                // if(dist[i][k]>distanceThreshold)  continue;
                 for(int j=0;j<n;j++)
                 {
-                    if(dist[k][j]>distanceThreshold)  continue;
+                    // if(dist[k][j]>distanceThreshold)  continue;
                     int newd=dist[i][k]+dist[k][j];
-                    if(dist[i][j]>newd && newd<=distanceThreshold)
+                    if(dist[i][j]>newd )
                     {
                         dist[i][j]=newd;
                     }
