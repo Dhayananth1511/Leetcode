@@ -5,7 +5,7 @@ class Solution {
         Deque<Integer> q = new ArrayDeque<>();
         for(int i=0;i<n;i++)
         {
-            while(!q.isEmpty() && q.peekFirst()<=i-k)
+            if(!q.isEmpty() && q.peekFirst()<=i-k)
             {
                 q.pollFirst();
             }
